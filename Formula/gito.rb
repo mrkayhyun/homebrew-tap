@@ -5,21 +5,21 @@
 class Gito < Formula
   desc "A fast, subcommand-based Git TUI for people who live in the terminal."
   homepage "https://github.com/mrkayhyun/gito"
-  version "1.1.1"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mrkayhyun/gito/releases/download/v1.1.1/gito_1.1.1_darwin_amd64.tar.gz"
-      sha256 "e4763eb9b3b99f7f145cbce02eb463716f1c51169707abc90c2edb678dd75345"
+      url "https://github.com/mrkayhyun/gito/releases/download/v1.2.0/gito_1.2.0_darwin_amd64.tar.gz"
+      sha256 "59146732d71f4522e316a4b30b311d75392bae329e1daa352ccaa349c4b314d5"
 
       define_method(:install) do
         bin.install "gito"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mrkayhyun/gito/releases/download/v1.1.1/gito_1.1.1_darwin_arm64.tar.gz"
-      sha256 "31bf33e52dbf74f089b02f4fb840afaa7e24c524fc1ae0b982d7c6f5d221c386"
+      url "https://github.com/mrkayhyun/gito/releases/download/v1.2.0/gito_1.2.0_darwin_arm64.tar.gz"
+      sha256 "0a621757ba0bf78f39fc13c4f461c4199a0436bd0a56cc66bdc3ac63915cf7e4"
 
       define_method(:install) do
         bin.install "gito"
@@ -29,15 +29,15 @@ class Gito < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mrkayhyun/gito/releases/download/v1.1.1/gito_1.1.1_linux_amd64.tar.gz"
-      sha256 "25e4e6566eccb263c8da57959d112bb86992ff3cfff8ec0e3f27465ddb87000f"
+      url "https://github.com/mrkayhyun/gito/releases/download/v1.2.0/gito_1.2.0_linux_amd64.tar.gz"
+      sha256 "5fde183fc20ff3f850285e3f2e88df5d0f35e41822a59ab2f454b63ab2b35c1f"
       define_method(:install) do
         bin.install "gito"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mrkayhyun/gito/releases/download/v1.1.1/gito_1.1.1_linux_arm64.tar.gz"
-      sha256 "a284d50d8002f248f8b5d61b32defe739a0fe5716c27c76cf915cc0d01246d89"
+      url "https://github.com/mrkayhyun/gito/releases/download/v1.2.0/gito_1.2.0_linux_arm64.tar.gz"
+      sha256 "69e14a59b4157ac1f35d8e1fead74eb99afe5ba28712fbd5f7273a6dc693ddd8"
       define_method(:install) do
         bin.install "gito"
       end
